@@ -1,0 +1,21 @@
+.User-container{
+    background: rgb(26, 130, 228);
+    padding: 20px;
+    color: black;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    align-items: center;
+    display: flex;
+    margin: 1rem;
+
+}
+
+#image{
+    border-radius: 100%;
+    width: 20rem;
+    height: 20rem;
+    
+    
+
+}
